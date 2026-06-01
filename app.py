@@ -162,6 +162,7 @@ with tab2:
         ax_t1.set_title("The Chronological Journey: Daily Workload & Well-being Trends", fontsize=14, fontweight='bold', pad=10)
         ax_t1.set_ylabel("Hours Worked / Day", fontsize=11)
         ax_t1.grid(True, linestyle='--', alpha=0.5)
+        ax_t1.tick_params(labelbottom=True)
         
         # Sub-Graph B: Sanity Fluctuation Tracker 
         ax_t2.plot(daily['date'], daily['personal_enjoyment'], color='#2ecc71', marker='o', linewidth=2, label='Average Enjoyment')
