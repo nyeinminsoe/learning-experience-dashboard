@@ -173,7 +173,11 @@ with tab2:
         ax_t2.grid(True, linestyle='--', alpha=0.5)
         ax_t2.legend(loc='upper left', frameon=True, facecolor='white')
         
-        fig2.autofmt_xdate(bottom_off=False)
+        plt.setp(ax_t1.get_xticklabels(), rotation=30, ha='right')
+        plt.setp(ax_t2.get_xticklabels(), rotation=30, ha='right')
+        
+        ax_t1.tick_params(labelbottom=True)
+        
         plt.tight_layout()
         st.pyplot(fig2)
         
