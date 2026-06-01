@@ -154,7 +154,7 @@ with tab2:
         # Aggregate daily tracking metrics safely
         daily = df.groupby('date').agg({'duration': 'sum', 'personal_enjoyment': 'mean', 'stress_level': 'mean'}).reset_index()
         
-        fig2, (ax_t1, ax_t2) = plt.subplots(2, 1, figsize=(12, 8), sharex=True)
+        fig2, (ax_t1, ax_t2) = plt.subplots(2, 1, figsize=(12, 8))
         
         # Sub-Graph A: Workload Flow
         ax_t1.plot(daily['date'], daily['duration'], color='#8e44ad', marker='o', linewidth=2, label='Total Hours')
