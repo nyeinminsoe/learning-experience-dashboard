@@ -173,7 +173,7 @@ with tab2:
         ax_t2.grid(True, linestyle='--', alpha=0.5)
         ax_t2.legend(loc='upper left', frameon=True, facecolor='white')
         
-        fig2.autofmt_xdate()
+        fig2.autofmt_xdate(bottom_off=False)
         plt.tight_layout()
         st.pyplot(fig2)
         
