@@ -2,8 +2,8 @@
 
 An interactive Streamlit dashboard and exploratory notebook analyzing a 6-month service-learning and internship experience from `learningexperience.csv`, accompanied by the final report and evaluation presentation.
 
-> **Streamlit App:** You can observe the streamlt app lift at [Streamlit Dashboard App](https://learning-experience-dashboard.streamlit.app/)
-> **Flask API Evolution:** This Streamlit build is the predecessor to the Flask JSON API + Chart.js dashboard (`learning-experience-dashboard-flask-api`, live at [Flask API Dashboard App](https://learning-experience-dashboard.onrender.com/)).
+> --**Streamlit App:** You can observe the streamlt app lift at [Streamlit Dashboard App](https://learning-experience-dashboard.streamlit.app/)
+> --**Flask API Evolution:** This Streamlit build is the predecessor to the Flask JSON API + Chart.js dashboard (`learning-experience-dashboard-flask-api`, live at [Flask API Dashboard App](https://learning-experience-dashboard.onrender.com/)).
 
 ## Features
 
